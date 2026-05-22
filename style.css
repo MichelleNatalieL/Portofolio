@@ -1,0 +1,130 @@
+body {
+    margin: 0;
+    background-color: #FFF8EC;
+}
+
+nav{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #546B41;
+    color: #FFF8EC;
+    padding: 10px;
+    position: sticky;
+    z-index: 100;
+    text-decoration: none;
+}
+
+.nav-kiri {
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    align-items: center;
+}
+
+.nav-kanan {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    padding-right: 20px;
+}
+
+.nav-kanan li a{
+    text-decoration: none;
+    color: #FFF8EC;
+}
+
+.home{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 40px;
+    /* padding-bottom: 10px; */
+    padding-left: 80px;
+    padding-right: 80px;
+}
+
+.foto{
+    width: 180px;
+    height: auto;
+    border-radius: 20x;
+}
+
+.home-kiri {
+    display: flex;
+    flex-direction: column;
+    /* gap: 10px; */
+    /* padding: 20px; */
+    color: #546B41;
+    max-width: 700px;
+}
+
+.home-kanan {
+    display: flex;
+    /* flex-direction: column; */
+    /* gap: 10px; */
+    justify-content: flex-end;
+    /* margin-left: auto; */
+}
+
+img {
+    display: flex;
+    /* width: 30%;
+    height: auto; */
+    padding: 10px;
+    /* padding-right: 20px; */
+}
+
+.about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-left: 80px;
+    padding-right: 80px;
+    color: #546B41;
+}
+
+.contact{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 40px;
+    color: #546B41;
+    font-size: 19px;
+}
+
+.card{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.card a{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #eee;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card img{
+    width: 25px;
+    height: auto;
+}
+
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #346739;
+    color: pink;
+    padding: 10px;
+}
